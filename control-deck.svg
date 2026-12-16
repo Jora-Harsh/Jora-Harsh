@@ -1,0 +1,87 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="deckBg" x1="0" y1="0" x2="1000" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0D1322" />
+      <stop offset="100%" stop-color="#090E1A" />
+    </linearGradient>
+
+    <linearGradient id="accentCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dotMatrix" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.12" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1000" height="320" rx="16" fill="url(#deckBg)" />
+  <rect width="1000" height="320" rx="16" fill="url(#dotMatrix)" />
+  <rect width="1000" height="320" rx="16" fill="url(#topGlow)" />
+  <rect x="1" y="1" width="998" height="318" rx="15" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <rect x="1" y="1" width="998" height="38" rx="15" fill="#0B101B" />
+  <line x1="1" y1="39" x2="999" y2="39" stroke="#1E293B" stroke-width="1" />
+  <circle cx="24" cy="20" r="5" fill="#FB7185" />
+  <circle cx="42" cy="20" r="5" fill="#FBBF24" />
+  <circle cx="60" cy="20" r="5" fill="#34D399" />
+  <text x="500" y="24" text-anchor="middle" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="12" letter-spacing="1">harsh-jora // full-stack-runtime (ahmedabad, in)</text>
+
+  
+  <line x1="28" y1="286" x2="972" y2="286" stroke="#1E293B" stroke-width="1" />
+  <circle cx="36" cy="286" r="4" fill="#22D3EE">
+    <animate attributeName="cx" values="36;964;36" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="36" y="86" fill="#22D3EE" font-family="&#39;Courier New&#39;, monospace" font-size="13" font-weight="700" letter-spacing="1.5">// ENGINEER PROFILE</text>
+  <text x="36" y="128" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Harsh Jora</text>
+  <text x="36" y="158" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="16" font-weight="500">Full Stack Developer  •  Junior Full Stack @ TheLineTech  •  MCA</text>
+
+  <text x="36" y="196" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5">AI speeds up boilerplate—real value lives in clean architecture,</text>
+  <text x="36" y="216" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5">auth &amp; data flows, debugging edge cases, and shipping real products.</text>
+
+  
+  <rect x="36" y="236" width="118" height="26" rx="6" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.4" />
+  <text x="95" y="253" text-anchor="middle" fill="#67E8F9" font-family="&#39;Courier New&#39;, monospace" font-size="11.5" font-weight="700">MERN &amp; NEXT.JS</text>
+
+  <rect x="164" y="236" width="118" height="26" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4" />
+  <text x="223" y="253" text-anchor="middle" fill="#A5B4FC" font-family="&#39;Courier New&#39;, monospace" font-size="11.5" font-weight="700">AWS • DOCKER</text>
+
+  <rect x="292" y="236" width="128" height="26" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4" />
+  <text x="356" y="253" text-anchor="middle" fill="#6EE7B7" font-family="&#39;Courier New&#39;, monospace" font-size="11.5" font-weight="700">POSTGRES • MONGO</text>
+
+  
+  <rect x="615" y="64" width="348" height="198" rx="12" fill="#0B101B" stroke="#1E293B" />
+  <text x="637" y="92" fill="#E2E8F0" font-family="&#39;Courier New&#39;, monospace" font-size="12" font-weight="700" letter-spacing="1">CAPABILITY MATRIX</text>
+
+  
+  <text x="637" y="120" fill="#94A3B8" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">Frontend &amp; Mobile (React / Next / RN)</text>
+  <rect x="637" y="128" width="304" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="637" y="128" width="272" height="7" rx="3.5" fill="url(#accentCyan)" />
+
+  
+  <text x="637" y="158" fill="#94A3B8" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">Backend, APIs &amp; Auth (Node / Express)</text>
+  <rect x="637" y="166" width="304" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="637" y="166" width="258" height="7" rx="3.5" fill="#38BDF8" />
+
+  
+  <text x="637" y="196" fill="#94A3B8" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">Databases &amp; Modeling (Mongo / Postgres)</text>
+  <rect x="637" y="204" width="304" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="637" y="204" width="244" height="7" rx="3.5" fill="#818CF8" />
+
+  
+  <text x="637" y="234" fill="#94A3B8" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">Cloud &amp; Delivery (AWS EC2 / Docker / CI)</text>
+  <rect x="637" y="242" width="304" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="637" y="242" width="228" height="7" rx="3.5" fill="#34D399" />
+
+  
+  
